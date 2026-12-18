@@ -1,0 +1,45 @@
+node_modules/
+
+build/
+
+dist/
+
+coverage/
+
+.DS_Store
+
+*.log
+
+.env*
+
+!.env.example
+
+# Sertifikalar ve gizli anahtar dosyaları
+
+*.pem
+
+*.key
+
+*.p12
+
+*.pfx
+
+*.jks
+
+# Gizli servis hesabı ve kimlik doğrulama JSON dosyaları
+
+*firebase-adminsdk*.json
+
+service-account*.json
+
+serviceAccount*.json
+
+credentials*.json
+
+*client-secret*.json
+
+*secret*.json
+
+# AI Studio çalışma alanı dosyaları
+
+.aistudio/
