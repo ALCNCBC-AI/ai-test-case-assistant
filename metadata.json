@@ -1,0 +1,6 @@
+{
+  "name": "AI Test Case Assistant",
+  "description": "Yazılım test ekipleri için Türkçe, yapay zekâ destekli gereksinim analizi ve test senaryosu oluşturma platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
